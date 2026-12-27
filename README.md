@@ -11,7 +11,7 @@
 
 <br/>
 
-<img src="assets/ascii-globe.svg" alt="animated ASCII globe — a slowly turning mind" width="620"/>
+<img src="assets/yad-ascii.svg" alt="animated ASCII art — YAD" width="600"/>
 
 </div>
 
