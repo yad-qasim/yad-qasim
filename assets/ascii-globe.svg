@@ -1,0 +1,388 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="614" height="277" viewBox="0 0 614 277">
+  <rect width="614" height="277" rx="16" fill="#0d1117"/>
+  <text x="8" y="12" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11" fill="#484f58">// a slowly turning mind — 188,508 neurons and counting</text>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="0.00s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                     * +   +</tspan>
+        <tspan x="8" dy="13">             +  *  : #   *:  #*:</tspan>
+        <tspan x="8" dy="13">           +   # %  .   %      ·  #</tspan>
+        <tspan x="8" dy="13">          #    .     %      .%     ·:*</tspan>
+        <tspan x="8" dy="13">       *+ ·  %            @     . %   #+</tspan>
+        <tspan x="8" dy="13">      :  # .     @              %     ·  +</tspan>
+        <tspan x="8" dy="13">     + ·     @         @     @     . %   :</tspan>
+        <tspan x="8" dy="13">    : #  %         @               %   · *</tspan>
+        <tspan x="8" dy="13">    *·  .      @         @              #·+</tspan>
+        <tspan x="8" dy="13">    +  #             @          @    %    *</tspan>
+        <tspan x="8" dy="13">     * ·   @     @          @           # :</tspan>
+        <tspan x="8" dy="13">     *   %.             @         @.   · +</tspan>
+        <tspan x="8" dy="13">       ·#     @               @       #*:</tspan>
+        <tspan x="8" dy="13">       +   ·% .     @     @       % ·  +</tspan>
+        <tspan x="8" dy="13">        * :      %.       .   %.    #</tspan>
+        <tspan x="8" dy="13">           +#  · #    %         #:  +</tspan>
+        <tspan x="8" dy="13">              :* + · #    #· : *</tspan>
+        <tspan x="8" dy="13">                     + +</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="0.45s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                      *+   :</tspan>
+        <tspan x="8" dy="13">             +   :*    ·#  * · +*</tspan>
+        <tspan x="8" dy="13">            #  ·  # · %   . #     : *</tspan>
+        <tspan x="8" dy="13">         + ·  %       .    %  .  #    :</tspan>
+        <tspan x="8" dy="13">       :* #      .@             %    *  +</tspan>
+        <tspan x="8" dy="13">      +·   .  @        @          .  #  :</tspan>
+        <tspan x="8" dy="13">     + #            @         @    %  .  *</tspan>
+        <tspan x="8" dy="13">     *  . %    @          @             # +</tspan>
+        <tspan x="8" dy="13">    +: %   .          @         @    .  · *</tspan>
+        <tspan x="8" dy="13">     #·     @                @        %  #:</tspan>
+        <tspan x="8" dy="13">    :    %        @     @         @    ·  +</tspan>
+        <tspan x="8" dy="13">     *·#      @                @   .   #:</tspan>
+        <tspan x="8" dy="13">      +     %.       @             % .  *</tspan>
+        <tspan x="8" dy="13">       *:·       %         @   %     ·#</tspan>
+        <tspan x="8" dy="13">         + # .       . %         ·#   +</tspan>
+        <tspan x="8" dy="13">            *   %·   #     %.   : * :</tspan>
+        <tspan x="8" dy="13">             +   *     ·#  :*# +</tspan>
+        <tspan x="8" dy="13">                      *+</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="0.90s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                       * :</tspan>
+        <tspan x="8" dy="13">               *  + #:   · #* :  +</tspan>
+        <tspan x="8" dy="13">           +·   #     %    %   ·#   :</tspan>
+        <tspan x="8" dy="13">        : *      . %         .  %   *</tspan>
+        <tspan x="8" dy="13">       *   #.  %        @        .   # +</tspan>
+        <tspan x="8" dy="13">     + ·#    .      @         @      .  *</tspan>
+        <tspan x="8" dy="13">     *  .  %               @        %   #+</tspan>
+        <tspan x="8" dy="13">     :  % .     @      @         @      · +</tspan>
+        <tspan x="8" dy="13">    +#·     @                @      . %   :</tspan>
+        <tspan x="8" dy="13">    :   .%         @               %   . *+</tspan>
+        <tspan x="8" dy="13">    *·         @         @      @      #·</tspan>
+        <tspan x="8" dy="13">     + #    %        @              %.   *</tspan>
+        <tspan x="8" dy="13">       *·         @        @          ·# :</tspan>
+        <tspan x="8" dy="13">       +  # .           @        %  #  +</tspan>
+        <tspan x="8" dy="13">          :#   %.   .       %       *:</tspan>
+        <tspan x="8" dy="13">          +   ·#     % . %   · # · +</tspan>
+        <tspan x="8" dy="13">             * :  * #   ·  *+  :*</tspan>
+        <tspan x="8" dy="13">                    :  *</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="1.35s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                       +:*</tspan>
+        <tspan x="8" dy="13">               +  #*  ·#    :+*  :</tspan>
+        <tspan x="8" dy="13">          + * :  ·  %      #·  #  *</tspan>
+        <tspan x="8" dy="13">        *   ·#     .    .%      .   #+</tspan>
+        <tspan x="8" dy="13">        :#   .  %    @        %     . :*</tspan>
+        <tspan x="8" dy="13">      * ·   %              @       %    :</tspan>
+        <tspan x="8" dy="13">     :   %.      @               @     ·# +</tspan>
+        <tspan x="8" dy="13">    * ·      @          @     @    .  %  :</tspan>
+        <tspan x="8" dy="13">    + #   %        @                % .  *</tspan>
+        <tspan x="8" dy="13">    *:  .      @          @             # +</tspan>
+        <tspan x="8" dy="13">    +  %   .          @         @   .%    *</tspan>
+        <tspan x="8" dy="13">      #·    @     @         @           *:</tspan>
+        <tspan x="8" dy="13">     :    %             @        .%   · +</tspan>
+        <tspan x="8" dy="13">      * :#     %              %      #*</tspan>
+        <tspan x="8" dy="13">        +   · %      %.          #·  +</tspan>
+        <tspan x="8" dy="13">           *:     .%     ·%  #.  :*</tspan>
+        <tspan x="8" dy="13">               * ·  * ·#    +*   +</tspan>
+        <tspan x="8" dy="13">                   +   +*</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="1.80s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                      :+ +</tspan>
+        <tspan x="8" dy="13">               * :· *#    #  + :*</tspan>
+        <tspan x="8" dy="13">          * +· #       . %    #    *</tspan>
+        <tspan x="8" dy="13">         : # .   % .      .   %     : *</tspan>
+        <tspan x="8" dy="13">       + ·   %        @     @     .#   :</tspan>
+        <tspan x="8" dy="13">      :*  %       @               %   ·*</tspan>
+        <tspan x="8" dy="13">     *·   .   @         @         .   #  +</tspan>
+        <tspan x="8" dy="13">    +  #            @          @    % .  *</tspan>
+        <tspan x="8" dy="13">     * .  %     @          @            # :</tspan>
+        <tspan x="8" dy="13">    +   % .            @         @  .   · +</tspan>
+        <tspan x="8" dy="13">      #      @               @        %  *</tspan>
+        <tspan x="8" dy="13">     :   .%        @     @         %  ·  +</tspan>
+        <tspan x="8" dy="13">      *:        @              @ .    #·</tspan>
+        <tspan x="8" dy="13">       + #   %       @             %  :*</tspan>
+        <tspan x="8" dy="13">         *:      . %       %  .    ·*</tspan>
+        <tspan x="8" dy="13">            +#·      · % .    ·%*   +</tspan>
+        <tspan x="8" dy="13">               :* #:  *   #:  + :</tspan>
+        <tspan x="8" dy="13">                   +   + *</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="2.25s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                     : +  +</tspan>
+        <tspan x="8" dy="13">               :+*    *· #  *   +</tspan>
+        <tspan x="8" dy="13">           :#*     %     .    #  *: +</tspan>
+        <tspan x="8" dy="13">         +·   ·%     . %         ·#   :</tspan>
+        <tspan x="8" dy="13">       : #     .   @        %.    %  ·*</tspan>
+        <tspan x="8" dy="13">      *   .%   @         @       .    # +</tspan>
+        <tspan x="8" dy="13">    + ·#    .        @         @     .  ·*</tspan>
+        <tspan x="8" dy="13">     * ·   %                @        %   #:</tspan>
+        <tspan x="8" dy="13">    :   % .      @      @         @     · +</tspan>
+        <tspan x="8" dy="13">    * #      @                @     .  % :</tspan>
+        <tspan x="8" dy="13">    +     %         @               % .  *+</tspan>
+        <tspan x="8" dy="13">     *: .       @         @     @      #·</tspan>
+        <tspan x="8" dy="13">      + #   .         @            .%    *</tspan>
+        <tspan x="8" dy="13">        *·   %  .  @        @ .     · *:</tspan>
+        <tspan x="8" dy="13">        : * #·          %      .%    +</tspan>
+        <tspan x="8" dy="13">            :*   %  .      .%     #:</tspan>
+        <tspan x="8" dy="13">              +  :*   #·* :  *+:</tspan>
+        <tspan x="8" dy="13">                   +   +  +</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="2.70s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                   :   +  +</tspan>
+        <tspan x="8" dy="13">              :  *  #   *·: # *:</tspan>
+        <tspan x="8" dy="13">           +   #%   .  %       · #+ :</tspan>
+        <tspan x="8" dy="13">        + *:   .    %       %      · *</tspan>
+        <tspan x="8" dy="13">       *  · %             @     .%    #+</tspan>
+        <tspan x="8" dy="13">       :#   .   @     @        @       · *</tspan>
+        <tspan x="8" dy="13">     +#·    %               @       .%   :</tspan>
+        <tspan x="8" dy="13">    :    %        @               @    · #+</tspan>
+        <tspan x="8" dy="13">    *·   .    @         @      @       # :</tspan>
+        <tspan x="8" dy="13">    + #    %        @               % .   *</tspan>
+        <tspan x="8" dy="13">     * .        @          @            # :</tspan>
+        <tspan x="8" dy="13">     +  %  .           @         @ . %   +</tspan>
+        <tspan x="8" dy="13">       #     % .             @         *:</tspan>
+        <tspan x="8" dy="13">       :   ·%      @     @      . %  · +</tspan>
+        <tspan x="8" dy="13">        * : #    % .       . %      #</tspan>
+        <tspan x="8" dy="13">           +  :·#     %         # + *</tspan>
+        <tspan x="8" dy="13">              * +  · #  : # ·: *</tspan>
+        <tspan x="8" dy="13">                    *  +  +</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="3.15s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                   +   +  +</tspan>
+        <tspan x="8" dy="13">              +  :*  ·  # *  ·+*</tspan>
+        <tspan x="8" dy="13">            *:  · #  %     .#    : *</tspan>
+        <tspan x="8" dy="13">        *+ ·  %        .  %    . #   +</tspan>
+        <tspan x="8" dy="13">       :  # .    %              %    #  +</tspan>
+        <tspan x="8" dy="13">      +·     %         @     @     . %  :</tspan>
+        <tspan x="8" dy="13">     :#   %        @               %  · *</tspan>
+        <tspan x="8" dy="13">    *    .     @         @             # ·+</tspan>
+        <tspan x="8" dy="13">    +· #             @          @    %    *</tspan>
+        <tspan x="8" dy="13">     * ·   @     @          @            #:</tspan>
+        <tspan x="8" dy="13">    :   % .             @         @.    · +</tspan>
+        <tspan x="8" dy="13">    * ·#      @               @       % *:</tspan>
+        <tspan x="8" dy="13">     +    ·%        @              % ·  +</tspan>
+        <tspan x="8" dy="13">       *:        %        @    %.     #</tspan>
+        <tspan x="8" dy="13">         +#  . %     .%          ·#   +</tspan>
+        <tspan x="8" dy="13">            *+    · %      %.   : * :</tspan>
+        <tspan x="8" dy="13">                *:    : #  :*#  +</tspan>
+        <tspan x="8" dy="13">                     * +  +</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="3.60s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                   +   + :</tspan>
+        <tspan x="8" dy="13">               *:·  *:   · #  :  +</tspan>
+        <tspan x="8" dy="13">            +  #      #   %  . #   +</tspan>
+        <tspan x="8" dy="13">         :*#     .%      .     %    *</tspan>
+        <tspan x="8" dy="13">       +·   . %        @         .  # +:</tspan>
+        <tspan x="8" dy="13">     +  #     .     @        @     % ·  *</tspan>
+        <tspan x="8" dy="13">     *   . %    @         @            # +</tspan>
+        <tspan x="8" dy="13">     : #   .          @         @    .  · *</tspan>
+        <tspan x="8" dy="13">    +#·     @                @        %  #:</tspan>
+        <tspan x="8" dy="13">    :    %        @     @          @   ·  +</tspan>
+        <tspan x="8" dy="13">    * ·       @                @       # :</tspan>
+        <tspan x="8" dy="13">     + #   %        @               %.   *</tspan>
+        <tspan x="8" dy="13">      *:·        @         @          ·#</tspan>
+        <tspan x="8" dy="13">       +  # .          @        % .#   +</tspan>
+        <tspan x="8" dy="13">          *    %.   %       %.      * :</tspan>
+        <tspan x="8" dy="13">          +  *#         %    · #  ·+</tspan>
+        <tspan x="8" dy="13">               : * #:    · # + :*</tspan>
+        <tspan x="8" dy="13">                       * +</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="4.05s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                   *   +:</tspan>
+        <tspan x="8" dy="13">              :+ # :  ·#    +*   +</tspan>
+        <tspan x="8" dy="13">          : *     · %   . # ·  #  *</tspan>
+        <tspan x="8" dy="13">        *    #  %  .    %       .  # +</tspan>
+        <tspan x="8" dy="13">      +  #    .      @       %      · :*</tspan>
+        <tspan x="8" dy="13">      *  ·  %              @       %   #+</tspan>
+        <tspan x="8" dy="13">     :  %  .     @     @         @     · +</tspan>
+        <tspan x="8" dy="13">    + ·      @               @      . %  :</tspan>
+        <tspan x="8" dy="13">    : #  %         @               %   . *+</tspan>
+        <tspan x="8" dy="13">    *·  .      @         @      @       #·</tspan>
+        <tspan x="8" dy="13">    +  #             @               %    *</tspan>
+        <tspan x="8" dy="13">      *·   %     @          @          ·#:</tspan>
+        <tspan x="8" dy="13">      +  % .            @        %.     +</tspan>
+        <tspan x="8" dy="13">        ·#     %             %       #*:</tspan>
+        <tspan x="8" dy="13">        +   ·#      @  . %       % · +</tspan>
+        <tspan x="8" dy="13">          * : *   %.     ·   #.   *</tspan>
+        <tspan x="8" dy="13">               + ·:*  ·#     *   +</tspan>
+        <tspan x="8" dy="13">                       +*</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="4.50s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                     * +</tspan>
+        <tspan x="8" dy="13">             +  * :· #   *· +  *</tspan>
+        <tspan x="8" dy="13">          *   ·#   .    %     #   #+</tspan>
+        <tspan x="8" dy="13">          #   .  %   @     . %      : *</tspan>
+        <tspan x="8" dy="13">       * ·   %             @   .  %·   :</tspan>
+        <tspan x="8" dy="13">      :  %        @              %    ·# +</tspan>
+        <tspan x="8" dy="13">     +·   .   @         @     @    .  %  :</tspan>
+        <tspan x="8" dy="13">    + #            @                % .  *</tspan>
+        <tspan x="8" dy="13">    *   . %    @          @             #·+</tspan>
+        <tspan x="8" dy="13">    +: %   .          @         @    .%   *</tspan>
+        <tspan x="8" dy="13">      #·    @                @           #:</tspan>
+        <tspan x="8" dy="13">     :   %.       @     @         %    · +</tspan>
+        <tspan x="8" dy="13">     * ·#      @              @       #:</tspan>
+        <tspan x="8" dy="13">       +  ·  %       @            % ·  *</tspan>
+        <tspan x="8" dy="13">         *:       %       %   %.   ·*</tspan>
+        <tspan x="8" dy="13">           + # · #   . % .     ·#   +</tspan>
+        <tspan x="8" dy="13">              :*  +:  #   # :  * :</tspan>
+        <tspan x="8" dy="13">                       +  *</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="4.95s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                     :*+</tspan>
+        <tspan x="8" dy="13">             *  :+*    ·#  *·  +</tspan>
+        <tspan x="8" dy="13">            #  ·  #·      .  #  * : +</tspan>
+        <tspan x="8" dy="13">         +·   %      .%    %     ·#   :</tspan>
+        <tspan x="8" dy="13">       :* %     .  @          .  %   ·*</tspan>
+        <tspan x="8" dy="13">      *    .   @        @         .   # +</tspan>
+        <tspan x="8" dy="13">    + ·#            @         @     %.   *</tspan>
+        <tspan x="8" dy="13">     *  .  %               @            # :</tspan>
+        <tspan x="8" dy="13">     :  % .     @      @         @  .   · +</tspan>
+        <tspan x="8" dy="13">    + #     @                @        %  *:</tspan>
+        <tspan x="8" dy="13">    :    .%        @               %   .  +</tspan>
+        <tspan x="8" dy="13">     *:        @         @     @       #·</tspan>
+        <tspan x="8" dy="13">      + #   .%       @              %    *</tspan>
+        <tspan x="8" dy="13">        *·      . @        @   .     ·* :</tspan>
+        <tspan x="8" dy="13">         +  #·          %.      % #   +</tspan>
+        <tspan x="8" dy="13">            :*  %·  .#     .%     *:</tspan>
+        <tspan x="8" dy="13">             +   *+    ·# :  # +</tspan>
+        <tspan x="8" dy="13">                      :+   +</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="5.40s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                     + +*</tspan>
+        <tspan x="8" dy="13">              :* +  #    ·: #* :</tspan>
+        <tspan x="8" dy="13">           +    #    . %       · #+ :</tspan>
+        <tspan x="8" dy="13">        : *     .   %      % .   % · *</tspan>
+        <tspan x="8" dy="13">       *   ·%   @        @       .   # +</tspan>
+        <tspan x="8" dy="13">       :#   .        @         @    .  :*</tspan>
+        <tspan x="8" dy="13">     *  ·   %               @       %   #:</tspan>
+        <tspan x="8" dy="13">     :  % .      @                @    ·  +</tspan>
+        <tspan x="8" dy="13">    * ·      @          @     @     .  % :</tspan>
+        <tspan x="8" dy="13">    + #   %        @                % .   *</tspan>
+        <tspan x="8" dy="13">     *  .       @         @             #</tspan>
+        <tspan x="8" dy="13">     +  #  .          @         @   .%   *</tspan>
+        <tspan x="8" dy="13">       #·    %     @        @          *:</tspan>
+        <tspan x="8" dy="13">       :*  %            @        %   · +</tspan>
+        <tspan x="8" dy="13">          :#    %  .       . %      #:</tspan>
+        <tspan x="8" dy="13">          +   :.#    % . #      #·+</tspan>
+        <tspan x="8" dy="13">              * +  *#   :  *· :*</tspan>
+        <tspan x="8" dy="13">                     : +   +</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="5.85s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                    +  + *</tspan>
+        <tspan x="8" dy="13">              +   #  · #:    :+*</tspan>
+        <tspan x="8" dy="13">          + *:  ·    %     #     :·*</tspan>
+        <tspan x="8" dy="13">        *   ·#         . %     .#   #+</tspan>
+        <tspan x="8" dy="13">        :#  .    %.   @        %     · *</tspan>
+        <tspan x="8" dy="13">      + ·    %              @      .%   :</tspan>
+        <tspan x="8" dy="13">     :#  %        @               %    ·# +</tspan>
+        <tspan x="8" dy="13">    *·   .    @         @          .   # :</tspan>
+        <tspan x="8" dy="13">    + #             @          @    % .   *</tspan>
+        <tspan x="8" dy="13">     * .  %     @          @            # :</tspan>
+        <tspan x="8" dy="13">    +:  % .            @         @  .     +</tspan>
+        <tspan x="8" dy="13">      #·     @               @        % *:</tspan>
+        <tspan x="8" dy="13">     :    .%       @     @        %   · +</tspan>
+        <tspan x="8" dy="13">       *: #     %             %  .   #:</tspan>
+        <tspan x="8" dy="13">         +    .%      %          #· : *</tspan>
+        <tspan x="8" dy="13">           *:     .%      %  #   :*</tspan>
+        <tspan x="8" dy="13">               *+:  * :#·   :*  +</tspan>
+        <tspan x="8" dy="13">                    +  +   +</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="6.30s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                    +  +   *</tspan>
+        <tspan x="8" dy="13">               *: · *#:   #  :  *</tspan>
+        <tspan x="8" dy="13">          * +· #       .  %   .#   +</tspan>
+        <tspan x="8" dy="13">         : #      %       .    %   *: +</tspan>
+        <tspan x="8" dy="13">       +·    .%        @     @    . #  :</tspan>
+        <tspan x="8" dy="13">     : #           @              %   ·*</tspan>
+        <tspan x="8" dy="13">     *   .%    @         @        .    #·+</tspan>
+        <tspan x="8" dy="13">    +· #             @         @     .    *</tspan>
+        <tspan x="8" dy="13">     * ·   @                @        %   #:</tspan>
+        <tspan x="8" dy="13">    :   % .      @      @         @.    · +</tspan>
+        <tspan x="8" dy="13">    * #      @                @        % :</tspan>
+        <tspan x="8" dy="13">     +   . %        @              %  .  *</tspan>
+        <tspan x="8" dy="13">      *:        @         @    % .     #</tspan>
+        <tspan x="8" dy="13">       + #  . %       @           .#   *</tspan>
+        <tspan x="8" dy="13">          *      . %       % .    · * :</tspan>
+        <tspan x="8" dy="13">          : + #         %     ·#*  +</tspan>
+        <tspan x="8" dy="13">               : *# : *  · #  + :</tspan>
+        <tspan x="8" dy="13">                    +  +  :</tspan>
+      </text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" begin="6.75s" dur="7.20s" repeatCount="indefinite"/>
+      <text x="0" y="21" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#7d8590" xml:space="preserve">
+        <tspan x="8" dy="13"> </tspan>
+        <tspan x="8" dy="13">                    +  +   +</tspan>
+        <tspan x="8" dy="13">               :+#  : *  #  :*  +</tspan>
+        <tspan x="8" dy="13">           : #    ·%     .  · #  *:</tspan>
+        <tspan x="8" dy="13">         +   · %    .  %        .  # +:</tspan>
+        <tspan x="8" dy="13">      +  #    .     @        %    % ·  *</tspan>
+        <tspan x="8" dy="13">      *  . %              @      .     #+</tspan>
+        <tspan x="8" dy="13">      : #  .    @     @         @   .   ·*</tspan>
+        <tspan x="8" dy="13">    +# ·    @                @       %    :</tspan>
+        <tspan x="8" dy="13">    :    %        @                @   · #+</tspan>
+        <tspan x="8" dy="13">    *·        @         @      @       # :</tspan>
+        <tspan x="8" dy="13">    + #    %        @               % .   *</tspan>
+        <tspan x="8" dy="13">     *: .        @         @           ·# :</tspan>
+        <tspan x="8" dy="13">      +  # .           @         @ .#    +</tspan>
+        <tspan x="8" dy="13">        #     %.    @       @.        *:</tspan>
+        <tspan x="8" dy="13">        +   ·#          .%     . %  ·+</tspan>
+        <tspan x="8" dy="13">          * : *   %.      . #    +#</tspan>
+        <tspan x="8" dy="13">              +  ·:*  # *    *+</tspan>
+        <tspan x="8" dy="13">                    +  + :</tspan>
+      </text>
+    </g>
+</svg>

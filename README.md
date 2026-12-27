@@ -11,7 +11,7 @@
 
 <br/>
 
-<img src="assets/typing.svg" alt="whoami → developer · pharmacist · researcher · eternal-curious" width="720"/>
+<img src="assets/ascii-globe.svg" alt="animated ASCII globe — a slowly turning mind" width="620"/>
 
 </div>
 
@@ -19,10 +19,9 @@
 
 ## About me
 
-I'm **Yad Qasim** — a developer and a pharmacist. I build full-stack products by
-day-light and explore the stranger edges of science, philosophy, literature and
-art by night-light. Kurdistan is where the questions start; the terminal is where
-they get tested.
+I'm **Yad Qasim** — a developer and a pharmacist. I build full-stack products and
+explore the stranger edges of science, philosophy, literature and art. Kurdistan
+is where the questions start; the terminal is where they get tested.
 
 <table>
 <tr>
@@ -31,7 +30,7 @@ they get tested.
 ### 🛠 Building
 
 - **Full-stack products** — Next.js · React · TypeScript · Node.js · NestJS · PostgreSQL
-- **Open-source tools** — Kurdish typography, sacred geometry, AI gateways, interactive science
+- **Open-source tools** — Kurdish typography, sacred geometry, AI gateways, streaming platforms
 - **Real systems** — ERP platforms, publishing infrastructure, geospatial & vision pipelines
 
 </td>
@@ -53,20 +52,110 @@ they get tested.
 
 ## Featured work
 
-| | Project | What it is | Stack |
-|---|---------|------------|-------|
-| 🧠 | [**Fly-Brain-Lab**](https://github.com/yad-qasim/Fly-Brain-Lab) | Interactive window into a complete fly brain — all **188,508 real neurons**, browser-native connectome explorer | TypeScript |
-| 🤖 | [**Enox-AI**](https://github.com/yad-qasim/Enox-AI) | Premium gateway to leading AI models — chat, agents and intelligent workflows on your own infrastructure | TypeScript |
-| 🌀 | [**the-Mandelbrot-set**](https://github.com/yad-qasim/the-Mandelbrot-set) | Real-time fractal explorer — smooth zooming, multiple fractal types, adjustable iteration depth | JavaScript · C |
-| 🕉️ | [**sacred-geometry**](https://github.com/yad-qasim/sacred-geometry) | Kurdish Sacred Geometry Study Platform & parametric Harmonograph generator | TypeScript |
-| ✍️ | [**Air-canvaser**](https://github.com/yad-qasim/Air-canvaser) | Draw in the air — real-time gesture drawing powered by computer vision | TypeScript |
-| 🏗️ | [**AIRS**](https://github.com/yad-qasim/airs) | Open-source Construction ERP — projects, finance, procurement, HSE & portals in one self-hosted platform | Next.js · NestJS · PostgreSQL |
+### 🧠 [Fly-Brain-Lab](https://github.com/yad-qasim/Fly-Brain-Lab)
+
+The first browser-native exploration of the **BANC v888 connectome** — all
+**188,508 real neurons**, every wireframe a real neuropil, every connection a
+real synapse count, with a leaky integrate-and-fire brain driving a fly in 3D.
+
+`TypeScript` · `neuroscience` · `connectome` · `neuromorphic-computing`
+
+<table>
+<tr>
+<td width="58%"><a href="https://github.com/yad-qasim/Fly-Brain-Lab"><img src="https://opengraph.githubassets.com/1/yad-qasim/Fly-Brain-Lab" alt="Fly-Brain-Lab" width="100%"/></a></td>
+<td width="42%" valign="middle" align="center">
+<a href="https://github.com/yad-qasim/Fly-Brain-Lab"><b>Open the lab →</b></a>
+</td>
+</tr>
+</table>
+
+### 🤖 [Enox-AI](https://github.com/yad-qasim/Enox-AI)
+
+A premium gateway for testing AI models and building your own agents — chat,
+agent creation and intelligent workflows on infrastructure you control.
+
+`TypeScript` · `ai` · `ai-agents` · `llm-gateway`
+
+<table>
+<tr>
+<td width="58%"><a href="https://github.com/yad-qasim/Enox-AI"><img src="https://opengraph.githubassets.com/1/yad-qasim/Enox-AI" alt="Enox-AI" width="100%"/></a></td>
+<td width="42%" valign="middle" align="center">
+<a href="https://github.com/yad-qasim/Enox-AI"><b>Explore Enox-AI →</b></a>
+</td>
+</tr>
+</table>
+
+### 🎬 [Enox-Streaming-Platform](https://github.com/yad-qasim/Enox-Streaming-Platform)
+
+A cinematic, secure-by-default streaming platform for movie & TV discovery —
+built with the same taste for dark-first interfaces as everything else I ship.
+
+`TypeScript` · `streaming` · `movies` · `tv-shows`
+
+<table>
+<tr>
+<td width="58%"><a href="https://github.com/yad-qasim/Enox-Streaming-Platform"><img src="https://opengraph.githubassets.com/1/yad-qasim/Enox-Streaming-Platform" alt="Enox-Streaming-Platform" width="100%"/></a></td>
+<td width="42%" valign="middle" align="center">
+<a href="https://github.com/yad-qasim/Enox-Streaming-Platform"><b>Start watching →</b></a>
+</td>
+</tr>
+</table>
+
+### 🏗️ [AIRS — Construction ERP](https://github.com/yad-qasim/airs)
+
+An open-source Construction ERP & Project Management System — projects, site
+operations, engineering, finance, procurement, HSE and portals in one
+self-hosted modular monolith (Next.js · NestJS · PostgreSQL).
+
+`TypeScript` · `erp` · `construction` · `open-source`
+
+<table>
+<tr>
+<td width="58%"><a href="https://github.com/yad-qasim/airs"><img src="https://opengraph.githubassets.com/1/yad-qasim/airs" alt="AIRS" width="100%"/></a></td>
+<td width="42%" valign="middle" align="center">
+<a href="https://github.com/yad-qasim/airs"><b>Enter AIRS →</b></a>
+</td>
+</tr>
+</table>
+
+### 🌀 [the-Mandelbrot-set](https://github.com/yad-qasim/the-Mandelbrot-set)
+
+An interactive JavaScript fractal explorer — smooth zooming, real-time
+rendering, multiple fractal types and adjustable iteration depth.
+
+`JavaScript` · `C` · `fractal` · `generative`
+
+<table>
+<tr>
+<td width="58%"><a href="https://github.com/yad-qasim/the-Mandelbrot-set"><img src="https://opengraph.githubassets.com/1/yad-qasim/the-Mandelbrot-set" alt="the-Mandelbrot-set" width="100%"/></a></td>
+<td width="42%" valign="middle" align="center">
+<a href="https://github.com/yad-qasim/the-Mandelbrot-set"><b>Dive deeper →</b></a>
+</td>
+</tr>
+</table>
+
+### 🔤 [krdfonts](https://github.com/yad-qasim/krdfonts)
+
+Open Kurdish typography infrastructure — browse, preview, download and install
+**972 Kurdish Unicode fonts** across 20 collections with a zero-dependency CLI.
+
+`TypeScript` · `fonts` · `kurdish` · `typography` · `unicode` · `rtl`
+
+<table>
+<tr>
+<td width="58%"><a href="https://github.com/yad-qasim/krdfonts"><img src="https://opengraph.githubassets.com/1/yad-qasim/krdfonts" alt="krdfonts" width="100%"/></a></td>
+<td width="42%" valign="middle" align="center">
+<a href="https://github.com/yad-qasim/krdfonts"><b>Browse the fonts →</b></a>
+</td>
+</tr>
+</table>
 
 ### Also exploring
 
-🔤 **KrdFonts** — Kurdish Unicode font library · 🇮🇶 **Bnusa** — Kurdish publishing &
-writing system · 🗺️ **KurdGeo** — geospatial infrastructure · 📍 **Bdozwa** — location
-intelligence · ➕ more at [**yadqasim.dev/projects**](https://yadqasim.dev/projects)
+🕉️ **sacred-geometry** — Kurdish Sacred Geometry platform & harmonograph ·
+✍️ **Air-canvaser** — gesture drawing via computer vision · 🇮🇶 **Bnusa** —
+Kurdish publishing system · 🗺️ **KurdGeo** · 📍 **Bdozwa** — more at
+[**yadqasim.dev/projects**](https://yadqasim.dev/projects)
 
 ---
 
@@ -83,9 +172,9 @@ intelligence · ➕ more at [**yadqasim.dev/projects**](https://yadqasim.dev/pro
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="https://github-readme-stats.vercel.app/api?username=yad-qasim&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9&ring_color=30363D" alt="GitHub stats"/></td>
+<td align="center" width="33%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yad-qasim&theme=tokyonight" alt="GitHub stats"/></td>
 <td align="center" width="33%"><img src="https://streak-stats.demolab.com?user=yad-qasim&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currentside=58A6FF&currentside-bg=1F6FEB&sideNums=8B949E&dates=8B949E&stroke=30363D" alt="Contribution streak"/></td>
-<td align="center" width="33%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yad-qasim&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&layout=compact" alt="Top languages"/></td>
+<td align="center" width="33%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yad-qasim&theme=tokyonight" alt="Languages per repo"/></td>
 </tr>
 </table>
 
